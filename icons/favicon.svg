@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect x="48" y="48" width="928" height="928" rx="260" fill="#0d1020" stroke="#9b87e8" stroke-width="64"/>
+  <g transform="translate(512 512) scale(2.3) translate(-513.5 -506)">
+  <defs><clipPath id="c"><rect x="300" y="470" width="424" height="134"/></clipPath></defs>
+  <polyline clip-path="url(#c)" points="366,455 416,620 466,510 516,620 566,455" fill="none" stroke="#86bfff" stroke-width="26" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/>
+  <polygon points="634,408 646,436 674,448 646,460 634,488 622,460 594,448 622,436" fill="#86bfff"/>
+  </g>
+</svg>
